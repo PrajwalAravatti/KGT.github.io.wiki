@@ -1,1 +1,4 @@
-**_________************************1] What are the kinds of problems we see in the nature? (iteration, recursion,backtracking).************************_________**
+# Course Learning Reflections
+
+## What are the kinds of problems we see in the nature? (iteration, recursion,backtracking).
+1. Iteration-
