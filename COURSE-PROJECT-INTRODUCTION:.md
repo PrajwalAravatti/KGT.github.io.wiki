@@ -2,3 +2,9 @@ We are embarking on an ambitious project to design and develop a smart city span
 
 **Team members **
 
+|  NAME  | ROLL NO |
+|--------|---------|
+|Subramanya A.T | 540 |
+|Sumanth Shet | 544 |
+|Mallikarjun Patil | 545 |
+|Prajwal Aravatti | 549 |
