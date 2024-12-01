@@ -12,6 +12,7 @@ More Scalable: Handling larger datasets and complex problems.
 More Resource-Efficient: Conserving energy and reducing hardware costs.
 More Reliable: Preventing out-of-memory errors and system crashes.
 Ultimately, efficient algorithms are crucial for building high-performance, scalable, and cost-effective software systems.   
+|-----------------------------|----------------|
 |different classes of problem | order of growth|
 
 
