@@ -1,11 +1,15 @@
 COURSE LEARNING REFLECTIONS:
 
+**1) what are the kind of problems we see in nature?**
+
 1)The fundamental problem solving  techniques are seen in natural process.
 iteration can be seen in natural cycles like day and night and organisms adapting to different environmental conditions.
 
 recursion can be  seen in branching of trees and in the structure of DNA molecule of organisms.
 
 back tracking can be seen in  process of natural selection and Darwin's theory where organisms Pruns  the non functional characters.
+
+**what is space and time efficiency? why are they important? Explain the different classes of problems and orders of growth**
 
 2)space efficiency is the measure of how much extra space the algorithm take apart from input.
   and time efficiency is the measure of the total running time of an algorithm.
@@ -107,3 +111,39 @@ Red-Black Tree: A self-balancing BST that uses color-coding to maintain balance.
 Heap: A tree-based data structure that can be used to implement priority queues.
 
 Trie: A tree-based data structure used for efficient string searching and prefix matching.
+
+**The need of array query algorithms and their implications .Their applications and principles**
+
+Array query algorithms are essential for efficiently retrieving information from a specific portion 
+of a dataset without recalculating from scratch every time. In scenarios where frequent queries 
+about data sub-ranges are needed—such as finding the sum, minimum, or maximum between 
+two indices—direct computation can be slow, especially for large datasets. Range query 
+algorithms work in reducing the time complexity.
+As already stated, range queries are essential for efficiently accessing data within specific 
+intervals. Structures like lookup tables, segment trees, sparse tables, and fenwick trees enable fast 
+processing of these queries.
+
+Application of array queries
+
+Websites like amazon allow customers to filter products based on price ranges.
+apps like google maps help user  find nearby  places by using  using their current location.
+financial trading platforms use range to allow traders to analyze stock performance over specific time period.
+
+principle 
+
+pre computation
+
+divide and conquer
+
+lazy propagation
+
+difference between trees and graphs and their traversals.
+
+|TREES | GRAPHS |
+|------|--------|
+|it is a collections of nodes and edges| it is a collection of vertices and edges |
+|there is a unique node called root node| there is no unique node |
+|Acyclic  graph | cyclic |
+
+|Pre order | In order |Post order |
+|----------|----------|-----------|
