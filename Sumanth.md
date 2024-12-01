@@ -147,3 +147,11 @@ difference between trees and graphs and their traversals.
 
 |Pre order | In order |Post order |
 |----------|----------|-----------|
+|root->left->right |left->root->right |left->right->root |
+|                  | gives elements in sorted order |      |
+
+|DFS | BFS |
+|----|-----|
+|Brave ones | cautious ones |
+|stack is used | queue is used |
+|tree edges are back edges | tree edges are cross edges |
