@@ -17,11 +17,11 @@ Orders of Growth: Represented using Big-O notation:
 5. O(2^n): Exponential time (e.g., subset problems).etc..
 
 ### The Hierarchical Data and Optimizations using Trees
-
+Tree:A non-linear data structure with a hierarchical relationship between nodes.
 Binary Search Tree (BST): Efficient for search, insertion, and deletion.
 AVL Tree: Self-balancing BST that maintains height balance for efficiency.
 2-3 Tree:
-Red-Black Tree:
+Red-Black Tree:Based On colour mapping.
 Trie: Specialized tree structure for text search, used in autocomplete.
 Heap: Used in priority queues and heap sort.
 
