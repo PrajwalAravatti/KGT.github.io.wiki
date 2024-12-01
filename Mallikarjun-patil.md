@@ -1,8 +1,19 @@
 # Course learning Reflections:
 ### What are the kinds of problems we see in nature?
-Iteration:Linear search in an array.
-Recursion:solving the Tower of Hanoi.
-Backtracking:N-Queens problem.
+1. Iteration:
+
+Animal migration patterns: Tracking movement paths by iterating through GPS data for each timestamp..
+
+Counting populations: Iterating through a list of population data to find averages, totals, or growth rates.
+
+2. Recursion: solving the Tower of Hanoi.
+
+Fibonacci sequence in nature: Appears in flower petal arrangements or shell spirals.
+
+Food chain hierarchy: Each level of the food chain depends on the previous one, forming a recursive dependency.
+
+3. Backtracking:N-Queens problem.
+Maze Solving: Backtracking is used to explore all possible paths and backtrack when hitting dead ends.
 
 ### What is space and time efficiency? Why are they important?
 Space Efficiency: Extra space taken by the algorithm.
@@ -50,12 +61,12 @@ Graphs: Routing algorithms in networks.
 
 ### Sorting and Searching Algorithms
 Sorting:
-1. Bubble sort:
-2. Selection Sort;
-3. Insertion sort:
-4. Quicksort: Divide-and-conquer
-5. Mergesort: Divide-and-conquer
-6. Heap sort:
+1. Bubble sort.
+2. Selection Sort.
+3. Insertion sort.
+4. Quicksort.
+5. Mergesort.
+6. Heap sort.
 
 Searching:
 
