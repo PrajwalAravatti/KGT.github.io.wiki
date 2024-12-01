@@ -15,8 +15,21 @@
  1. Faster Results and Enhanced User Satisfaction
  2. Better Scalability: Effectively Managing Larger and More Complex Data
 > Different class of problems and orders of growth
+| Problem Name            | Order of Growth |
+|-------------------------|-----------------|
+| Constant Time           | O(1)            |
+| Logarithmic Time        | O(log n)        |
+| Linear Time             | O(n)            |
+| Linear-Logarithmic Time | O(n log n)      |
+| Quadratic Time          | O(n²)           |
+| Cubic Time              | O(n³)           |
+| Exponential Time        | O(2^n)          |
 
-  | Different class of problems | orders of growth |
+##  Different design principles 
+
+##  The hierarchical data and how different tree data structures solve and optimize over the problem scenarios
+
+
 
  
  
