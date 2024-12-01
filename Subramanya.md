@@ -1,4 +1,13 @@
 # Course Learning Reflections
 
+
 ## What are the kinds of problems we see in the nature? (iteration, recursion,backtracking).
-1. Iteration-
+
+1. Iteration-Looping structures, e.g., calculating factorial or Fibonacci sequences.
+2. Recursion: Divide-and-conquer problems like merging two sorted arrays or solving mazes.
+3. Backtracking: Puzzle solving, like Sudoku or the N-Queens problem.
+
+
+## What is space and time efficiency? Why are they important? Explain the different class of problems and orders of growth?
+1. 
+ 
