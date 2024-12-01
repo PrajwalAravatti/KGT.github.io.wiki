@@ -155,3 +155,33 @@ difference between trees and graphs and their traversals.
 |Brave ones | cautious ones |
 |stack is used | queue is used |
 |tree edges are back edges | tree edges are cross edges |
+
+**Sorting and Searching Algorithms**
+Sorting:
+
+Bubble sort.
+
+Selection Sort.
+
+Insertion sort.
+
+Quicksort.
+
+Mergesort.
+
+Heap sort.
+
+Searching:
+
+1.Binary Search: Logarithmic time for sorted data.
+
+Applications: Database queries, information retrieval.
+
+Importance of Graph Algorithms
+Spanning Trees:
+Minimum spanning tree (Prim’s or Kruskal’s algorithm): Network design and circuit layout.
+
+Shortest Paths:
+Dijkstra’s Algorithm: Routing in GPS systems.
+
+Floyd-Warshall Algorithm: Finding shortest paths between all pairs of nodes.
