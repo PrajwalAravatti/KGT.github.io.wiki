@@ -14,6 +14,9 @@
 > IMPORTANCE
  1. Faster Results and Enhanced User Satisfaction
  2. Better Scalability: Effectively Managing Larger and More Complex Data
+> Different class of problems and orders of growth
+
+  | Different class of problems | orders of growth |
 
  
  
