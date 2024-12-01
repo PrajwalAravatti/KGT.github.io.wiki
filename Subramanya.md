@@ -12,9 +12,10 @@
 1. Space efficiency - It refers to how efficiently an algorithm utilizes memory resources.
 2. Time efficiency - It indicates how quickly an algorithm performs its task.
 > IMPORTANCE
- 1. Faster Results and Enhanced User Satisfaction
- 2. Better Scalability: Effectively Managing Larger and More Complex Data
-> Different class of problems and orders of growth
+ 1. Faster Results and Enhanced User Satisfaction.
+ 2. Better Scalability: Effectively Managing Larger and More Complex Data.
+> Different class of problems and orders of growth.
+
 | Problem Name            | Order of Growth |
 |-------------------------|-----------------|
 | Constant Time           | O(1)            |
