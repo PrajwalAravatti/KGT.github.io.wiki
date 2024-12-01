@@ -28,7 +28,28 @@
 
 ##  Different design principles 
 
-##  The hierarchical data and how different tree data structures solve and optimize over the problem scenarios
+##  Hierarchical data and how different tree data structures solve and optimize over the problem scenarios
+1. Tree: A hierarchical, non-linear data structure with a root node and child nodes forming a parent-child relationship.
+
+2. Binary Search Tree (BST): A tree where each node has at most two children, and the left child is smaller while the right child is larger.
+
+3. AVL Tree: A self-balancing binary search tree that maintains a height difference of no more than one between subtrees.
+
+4. 2-3 Tree: A balanced tree where each node can have two or three children and stores one or two keys.
+
+5. Red-Black Tree: A binary search tree where each node is colored either red or black to maintain balance through specific rules.
+
+6. Trie: A tree-like structure used for efficient text search, where each node represents a character in a word.
+
+7. Heap: A complete binary tree used in priority queues where the parent node is either larger or smaller than its children, depending on the heap type.
+
+## The need of array query algorithms and their implications. Their applications and principles need to be discussed.
+ 
+
+
+
+
+
 
 
 
