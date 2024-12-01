@@ -9,5 +9,7 @@
 
 
 ## What is space and time efficiency? Why are they important? Explain the different class of problems and orders of growth?
-1. 
+1. Space efficiency - It refers to how efficiently an algorithm utilizes memory resources.
+2. Time efficiency - It indicates how quickly an algorithm performs its task.
+* 
  
