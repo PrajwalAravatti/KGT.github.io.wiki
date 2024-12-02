@@ -44,9 +44,26 @@
 7. Heap: A complete binary tree used in priority queues where the parent node is either larger or smaller than its children, depending on the heap type.
 
 ## The need of array query algorithms and their implications. Their applications and principles need to be discussed.
- 
+ Algorithms like segment trees, and binary indexed trees efficiently solve range query problems. Applications include:
+1. Range Sum Queries: Used in financial analytics.
+2. Sparse Tables: For static range minimum/maximum queries in competitive programming.
 
+## Differentiate between tree and graphs and their traversals. The applications of each?
+* Trees: A special type of graph with no cycles, used for hierarchical data representation (e.g., file systems).
 
+* Graphs: General structures that can represent networks, with or without cycles (e.g., social networks).
+
+* Traversals:
+
+* Trees: Inorder, preorder, postorder.
+
+* Graphs: BFS, DFS.
+
+* Applications:
+
+* Trees: Parse trees in compilers.
+
+* Graphs: Routing algorithms in networks.
 
 
 
