@@ -16,7 +16,7 @@
  2. Better Scalability: Effectively Managing Larger and More Complex Data.
 > Different class of problems and orders of growth.
 
-| Problem Name            | Order of Growth |
+| Problem Type            | Order of Growth |
 |-------------------------|-----------------|
 | Constant Time           | O(1)            |
 | Logarithmic Time        | O(log n)        |
