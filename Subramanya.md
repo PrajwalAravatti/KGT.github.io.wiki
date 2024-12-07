@@ -65,8 +65,22 @@
 
 * Graphs: Routing algorithms in networks.
 
-##Deliberate on sorting and searching algorithms, the technique behind each and they connect to real world
-* 
+## Deliberate on sorting and searching algorithms, the technique behind each and they connect to real world
+> Sorting Algorithms
+1. Bubble Sort
+2. Selection Sort
+3. Insertion Sort
+4. Merge Sort
+5. Quick Sort
+6. Heap Sort
+> Searching Algorithms
+1. Linear Search
+2. Binary Search
+3. Hashing
+4. BFS and DFS
+
+
+## Discuss the importance of graph algorithms with respect to spanning trees and shortest paths
 
 
 
