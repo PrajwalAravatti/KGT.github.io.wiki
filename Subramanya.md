@@ -65,6 +65,10 @@
 
 * Graphs: Routing algorithms in networks.
 
+##Deliberate on sorting and searching algorithms, the technique behind each and they connect to real world
+* 
+
+
 
 
 
