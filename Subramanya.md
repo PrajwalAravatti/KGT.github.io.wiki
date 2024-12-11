@@ -84,12 +84,13 @@
 1. Spanning Trees
    * Minimum Spanning Tree (Prim’s, Kruskal’s)
    Application- 1.Network Design
-                2. Circuit Layout
+                2.Circuit Layout
 2. Shortest Paths
    * Dijkstra’s Algorithm - Routing in GPS Systems
    * Floyd-Warshall Algorithm -Network Analysis
 
 ## Discuss about the different studied algorithm design techniques.
+  *
 
 
 
