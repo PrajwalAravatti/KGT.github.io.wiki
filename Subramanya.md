@@ -89,9 +89,6 @@
    * Dijkstra’s Algorithm - Routing in GPS Systems
    * Floyd-Warshall Algorithm -Network Analysis
 
-## Discuss about the different studied algorithm design techniques.
-  *
-
 
 
 
